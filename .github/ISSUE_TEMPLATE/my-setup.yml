@@ -1,0 +1,28 @@
+name: My setup
+description: You want to try this and aren't sure it fits (English or Korean is fine)
+title: "[Setup] <what you want to do>"
+labels: ["setup"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe your setup and what you want to do. Someone with a similar setup may be able to help.
+        Please check the "Tested setup" and "Limits" sections of the README first.
+  - type: input
+    id: devices
+    attributes:
+      label: Your devices
+      placeholder: "Galaxy Tab S10 + Mac mini M4, macOS 26"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What you want to do
+      placeholder: "Edit photos on my tablet from the couch, with the Mac's monitor turned off"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Questions or concerns

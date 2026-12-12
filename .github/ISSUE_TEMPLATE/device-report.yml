@@ -1,0 +1,66 @@
+name: Device report
+description: Share how it worked on your Mac and phone (English or Korean is fine)
+title: "[Device] <phone> + <Mac>"
+labels: ["device report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing. Reports like this help the next person with the same phone or Mac.
+        I don't maintain this actively, so other users may answer before I do.
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Works
+        - Works with problems
+        - Doesn't work
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone or tablet
+      placeholder: "Galaxy Z Fold8 (SM-F971N), unfolded"
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client app and version
+      placeholder: "Artemis (version from the app's about screen)"
+  - type: input
+    id: stream
+    attributes:
+      label: Stream settings
+      placeholder: "2448x1848, 60 fps, HEVC"
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: "MacBook Pro 14 M3 Pro, macOS 26.6.2, one external monitor"
+    validations:
+      required: true
+  - type: input
+    id: sunshine
+    attributes:
+      label: Sunshine version
+      placeholder: "2026.1210.14002"
+  - type: input
+    id: size
+    attributes:
+      label: Desktop size you ended up using
+      description: From System Settings > Displays during a session
+      placeholder: "1224x924 (default)"
+  - type: textarea
+    id: notes
+    attributes:
+      label: What happened
+      description: What worked, what didn't, anything you changed
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: The last lines of ~/.config/sunshine/virtual-display/smvd.log
+      render: text
