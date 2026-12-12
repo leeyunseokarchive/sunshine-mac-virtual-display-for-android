@@ -2,13 +2,26 @@
 
 Use your Mac from an Android phone, including a Galaxy Fold or Flip, with [Sunshine](https://github.com/SunshineStream/Sunshine) and [Artemis](https://github.com/ClassicOldSong/moonlight-android) or [Moonlight](https://github.com/moonlight-stream/moonlight-android).
 
-When you connect, the Mac gets a virtual display shaped like your phone's screen, with text at a readable size, and the Mac's own screens turn off. When you leave, the screens and their layout come back and the Mac locks itself.
-
-It is a small add-on for Sunshine on macOS: one helper program and a few shell scripts. Sunshine itself is not modified.
-
 [한국어 README](README.ko.md)
 
-<!-- photos: Fold8 unfolded and folded, to be added -->
+<p>
+  <img src="docs/fold-unfolded.jpg" width="49%" alt="Galaxy Z Fold8, unfolded, showing the Mac desktop at 1224x924">
+  <img src="docs/fold-folded.jpg" width="49%" alt="The same session on the folded Fold8, propped up on a desk">
+</p>
+
+A MacBook Pro at home, used from a Galaxy Z Fold8. Left: unfolded, a 1224×924 Mac desktop made for the Fold's screen. Right: the same session, folded.
+
+## Everything happens on its own
+
+The tools I tried could make a virtual display, but I still had to switch to it, turn the Mac's screens off, and put everything back when I was done. Here you only connect and disconnect.
+
+1. Connect, and the Mac switches to a screen made for your phone. A virtual display with your phone's shape and a readable text size becomes the Mac's only screen. No menu bar app, nothing to click on the Mac.
+2. Disconnect, and the Mac goes back to normal. Quit in the app, lose the connection for more than 60 seconds, or have Sunshine crash: the Mac's own screens come back in the same arrangement, with your windows on them.
+3. Then the Mac locks and its screens turn off. It doesn't sit at home unlocked with its screens on, and the screens don't use power while nobody is looking at them. The Mac stays awake and on the network, so you can connect again from outside.
+
+The Mac's screens also stay off during the session, so someone near the Mac at home doesn't see what you're doing on your phone.
+
+It is a small add-on for Sunshine on macOS: one helper program and a few shell scripts. Sunshine itself is not modified.
 
 ## Why I made this
 

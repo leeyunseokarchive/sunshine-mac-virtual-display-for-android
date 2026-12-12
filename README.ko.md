@@ -1,14 +1,27 @@
 # Sunshine Mac Virtual Display for Android
 
-안드로이드 폰(갤럭시 폴드, 플립 포함)에서 [Sunshine](https://github.com/SunshineStream/Sunshine)과 [Artemis](https://github.com/ClassicOldSong/moonlight-android) 또는 [Moonlight](https://github.com/moonlight-stream/moonlight-android)로 맥을 쓸 때 필요한 설정을 자동으로 해줍니다.
-
-접속하면 맥에 폰 화면 모양의 가상 화면이 생기고, 글씨는 읽기 좋은 크기로 맞춰지며, 맥 본체 화면은 꺼집니다. 접속을 끝내면 맥 화면과 배치가 원래대로 돌아오고 맥이 잠깁니다.
-
-맥용 Sunshine에 붙여 쓰는 작은 애드온입니다. 헬퍼 프로그램 하나와 셸 스크립트 몇 개로 되어 있고, Sunshine 자체는 고치지 않습니다.
+안드로이드 폰(갤럭시 폴드, 플립 포함)에서 [Sunshine](https://github.com/SunshineStream/Sunshine)과 [Artemis](https://github.com/ClassicOldSong/moonlight-android) 또는 [Moonlight](https://github.com/moonlight-stream/moonlight-android)로 맥을 쓸 때 필요한 화면 설정을 자동으로 해줍니다.
 
 [English README](README.md)
 
-<!-- 사진: 폴드8 펼친 화면, 접은 화면 (추가 예정) -->
+<p>
+  <img src="docs/fold-unfolded.jpg" width="49%" alt="펼친 갤럭시 Z 폴드8에 1224x924 맥 화면이 보이는 모습">
+  <img src="docs/fold-folded.jpg" width="49%" alt="같은 세션을 접은 폴드8로 보는 모습">
+</p>
+
+집에 있는 맥북 프로를 갤럭시 Z 폴드8로 쓰는 모습입니다. 왼쪽은 펼친 화면에 맞춘 1224×924 맥 화면이고, 오른쪽은 같은 세션을 접어서 보는 모습입니다.
+
+## 전부 자동으로 됩니다
+
+제가 써본 도구들은 가상 화면을 만들어주기는 했지만, 그 화면으로 바꾸고, 맥 화면을 끄고, 끝나면 원래대로 되돌리는 일은 직접 해야 했습니다. 이 애드온은 접속하고 끊기만 하면 됩니다.
+
+1. 접속하면 폰에 맞춘 화면으로 바뀝니다. 폰 화면 비율과 읽기 좋은 글씨 크기에 맞춘 가상 화면이 맥의 유일한 화면이 됩니다. 메뉴 막대 앱도, 맥에서 누를 버튼도 없습니다.
+2. 접속을 끊으면 원래대로 돌아옵니다. 앱에서 종료하거나, 연결이 60초 넘게 끊기거나, Sunshine이 멈춰도 맥 화면이 원래 배치로 돌아오고 창도 그 위로 돌아옵니다.
+3. 그다음 맥을 잠그고 화면을 끕니다. 집에 있는 맥이 잠기지 않은 채 화면이 켜져 있지 않고, 아무도 보지 않는 화면에 전기를 쓰지도 않습니다. 맥은 깨어 있는 상태로 네트워크에 연결되어 있어서 밖에서 다시 접속할 수 있습니다.
+
+접속해 있는 동안에도 맥 화면은 꺼져 있어서, 집에서 맥 근처에 있는 사람이 폰으로 하는 작업을 볼 수 없습니다.
+
+맥용 Sunshine에 붙여 쓰는 작은 애드온입니다. 헬퍼 프로그램 하나와 셸 스크립트 몇 개로 되어 있고, Sunshine 자체는 고치지 않습니다.
 
 ## 만든 이유
 
