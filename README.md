@@ -11,6 +11,12 @@ Use your Mac from an Android phone, including a Galaxy Fold or Flip, with [Sunsh
 
 A MacBook Pro at home, used from a Galaxy Z Fold8. Left: unfolded, a 1224×924 Mac desktop made for the Fold's screen. Right: the same session, folded.
 
+<p>
+  <a href="docs/demo.mp4"><img src="docs/demo-poster.jpg" width="100%" alt="During a session: the whole Mac desktop on the Fold8, used with touch"></a>
+</p>
+
+46 seconds of that: connect and the Mac's screens go off with the whole desktop on the phone, disconnect and they come back. Click the picture to play it; there is no sound.
+
 ## Everything happens on its own
 
 The tools I tried could make a virtual display, but I still had to switch to it, turn the Mac's screens off, and put everything back when I was done. Here you only connect and disconnect.
